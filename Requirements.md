@@ -7,6 +7,7 @@
   * Terms and Conditions of the property
   * Features of the property
   * Information about the owner
+  * Great Reviews from our guest book
 ## Booking System
 #### Mandatory Requirements
 * The system shall allow clients to request days to book using a calendar.
