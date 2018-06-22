@@ -23,8 +23,8 @@
   * Number of people
   * ETA (after 2pm)
   * Preferred payment method: 
-    * Cash on arrival
-    * Direct debit
+    * Cash on arrival (Option 2)
+    * Direct debit    (Option 1)
   * Arrival Date
   * Departure Date 
 * The user must accept the terms and conditions prior to placing a booking.
