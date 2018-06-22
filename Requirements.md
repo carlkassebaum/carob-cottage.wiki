@@ -1,14 +1,14 @@
 # Functional Requirements
 ## General Information
 #### Mandatory Requirements
-* The system shall provide the following information to users: 
-  * Historical Information about the property
-  * Appropriate photo gallery of photos
-  * Terms and Conditions of the property
-  * Features of the property
-  * Information about the owner
-  * Great Reviews from the guest book
-  * A link to the company Facebook page
+The system shall provide the following information to users: 
+* Historical Information about the property
+* Appropriate photo gallery of photos
+* Terms and Conditions of the property
+* Features of the property
+* Information about the owner
+* Great Reviews from the guest book
+* A link to the company Facebook page
 ## Booking System
 #### Mandatory Requirements
 * The system shall allow clients to quickly check availability through the site toolbar.
