@@ -6,7 +6,7 @@ The following tariff rates and rules apply:
 * $170.00 per night for a 7 night stay.
 * $165.00 per night for a stay of 8 or more nights.
 * Extra people @ $30.00 per person per night.
-
+* Minimum 2 night stay. 1 night stay negotiable at extra rate. 
 ## General Rules
 
 * Not appropriate for children or people with limited mobility. No wheelchair access.
