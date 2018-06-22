@@ -1,12 +1,11 @@
 # Functional Requirements
-## Website - Front End
-### General Information
+## General Information
+#### Mandatory Requirements
 * The system shall provide the following information to users: 
   * Historical Information about the property
   * Appropriate photo gallery of photos
   * Terms and Conditions of the property
-  * 
-### Booking System
+## Booking System
 * The system shall allow clients to request days to book using a calendar.
 * A price estimation for the clients booking shall be displayed to the client on request.
 * Bookings shall be sent to the administrator via email
