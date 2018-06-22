@@ -1,0 +1,48 @@
+# Site Information 
+Here is the critical information to be integrated into the site. This information is conveyed through various mechanisms throughout the site, however all of it is captured in one way or another. 
+
+## Tariff Information
+The following tariff rates and rules apply: 
+* $185.00 per night base rate. 
+* $170.00 per night for a 7 night stay.
+* $165.00 per night for a stay of 8 or more nights.
+* Extra people @ $30.00 per person per night.
+
+## Terms and Conditions
+The following conditions must be read before a client can place a booking enquiry:
+
+* Not appropriate for children.
+* Pets not allowed under any circumstances.
+* Deposit is non refundable.
+* Less than 1 weeks notice of cancellation, 100% total value of booking will be forfeited.
+1. General Requirements
+a) Guests and Visitors must comply with Terms and Conditions during their stay.
+b) Guests must notify the Manager of any disputes or complaints from neighbours as soon as is practicable.
+c) Extra Guests CANNOT stay for free and must notify the Manager of their intention to stay.
+2. Noise and Residential Amenity
+a) Guests and Visitors must not create noise which is offensive to occupiers of neighbouring properties especially between 10pm - 8am and during arrival and departure at any time throughout the occupancy.
+b) Offensive noise is prohibited and may result in termination of permission to occupy the Property, eviction, loss of rental paid and extra charges which may be deducted from the Bond.
+c) Guests and Visitors must not engage in anti-social behaviour and must minimise their impact upon the residentil amenity of neighbours and local community.
+3. Visitors
+a) Guests are responsible for ensuring the limits set on Visitor numbers is complied with at all times.
+b) Guests are responsible for ensuring that Visitors comply with rules set out under Terms and Conditions.
+c) Any additional Guests who stay overnight MUST PAY for their accommodation. Extra bedding used will be charged accordingly for the duration of your stay unless otherwise advised.
+d) If you have planned to invite family/friends to the cottage to prepare for a special occasion eg. wedding or other function, then permission must be sought from the owner. An extra charge may apply and if so, the payment must be made immediately on arrival. Failure to comply may result in the extra persons having to vacate the property.
+4. Gatherings or Functions
+a) The property is not a Party House and any such activities are strictly prohibited.
+b) Any gathering, celebration or entertainment permitted at the Property must not conflict with residential amenity and must comply with all the other requirements.
+5. Security
+Whenever you are absent from the Property, close all windows and lock doors to maintain security and prevent rain and water damage. 
+6. Smoking
+Smoking is strictly prohibited indoors. Cigarette butts are to be put in the ashtray and not in the garden. A fee of $25 will be charged if cigarette butts are thrown anywhere on the property.
+7. BBQ
+Please clean the BBQ after use and ensure that the gas bottle has been turned off.
+8. Damages and Breakages
+Damages and breakages must be reported to the manager.
+9. On Departure Arrangements
+Keys are to be left on the bench where collected. Dishes are to be washed and put away and inside rubbish bins emptied into outside bins. All heating, cooling and lights to be turned off and fire left safely. Do not under any cicumstances empty ash from the fire into the rubbish bins or on the garden.
+10. Emergency Contact
+In the event of an emergency relating to the Property, please call Dianne on 0413249322 or David on 0437122727.
+11. Compliance
+a) Breach of these rules is a breach of the Terms and Conditions of occupancy. Extra guests not paying will be asked to leave the premises immediately.
+b) The Owner/Manager reserves the right to terminate permission to occupy and to evict from the Property, Guests or Visitors who refuse to follow these rules or who cause a nuisance.
