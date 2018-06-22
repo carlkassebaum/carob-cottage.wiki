@@ -8,6 +8,18 @@ The following tariff rates and rules apply:
 * $165.00 per night for a stay of 8 or more nights.
 * Extra people @ $30.00 per person per night.
 
+## General Rules
+
+* Not appropriate for children or people with limited mobility. No wheelchair access.
+* Minimum 2 night booking is required for Friday and Saturday.
+* Minimum 3 night booking for Easter weekend and during Vintage Festival.
+* Only the queen bedroom will be made available when 1 couple only is staying. Please notify me at time of booking if you are 2 singles.
+* Check in time 2:00PM
+* Check out time 10:00AM
+* No smoking indoors.
+* Strictly no pets.
+* Please ensure that you have read the Terms and Conditions before proceeding with your enquiry.
+
 ## Terms and Conditions
 The following conditions must be read before a client can place a booking enquiry:
 
@@ -46,3 +58,5 @@ In the event of an emergency relating to the Property, please call Dianne on 041
 11. Compliance
 a) Breach of these rules is a breach of the Terms and Conditions of occupancy. Extra guests not paying will be asked to leave the premises immediately.
 b) The Owner/Manager reserves the right to terminate permission to occupy and to evict from the Property, Guests or Visitors who refuse to follow these rules or who cause a nuisance.
+
+## Historical Information
