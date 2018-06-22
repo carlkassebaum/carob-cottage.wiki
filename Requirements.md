@@ -43,10 +43,7 @@
 * The system shall display users with a list of key places of interest, providing: 
   * Key places of interest.
   * Descriptions of places.
-* The system shall provide a link to barossa.com.
-
-#### Desired Requirements
-* If the administrator accepts the booking request, the system shall automatically send an email to the user, outlining all details usually sent by the administrator to the client, outlining in the "Client Approval Documentation" Wiki page. 
+* The system shall provide a link to barossa.com. 
 
 ## Website - Administrative Control 
 #### Mandatory Requirements
