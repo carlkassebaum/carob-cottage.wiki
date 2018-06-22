@@ -39,7 +39,7 @@
 ## Location
 #### Mandatory Requirements
 * The system shall display a map with the location of Carob Cottage on it, along with key locations of places of interest.
-* The system shall allow users to toggle key locations based on walking distance, 10 minute drive, half an hour drive, and an hours drive. 
+* The system shall allow users to toggle key locations based on walking distance and a 10 minute drive. 
 * The system shall display users with a list of key places of interest, providing: 
   * Key places of interest.
   * Descriptions of places.
