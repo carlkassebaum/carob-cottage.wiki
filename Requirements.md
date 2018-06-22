@@ -13,8 +13,8 @@
 #### Mandatory Requirements
 * The system shall allow clients to quickly check availability through the site toolbar.
 * The system shall allow clients to request days to book using a calendar.
-* A price estimation for the clients booking shall be displayed to the client on request.
-* The user will be required to 
+* A price estimation (explicitly stating AUD) for the clients booking shall be displayed to the client on request.
+* The user will be required to provide: 
   * Name
   * Postcode (optional) 
   * Country
