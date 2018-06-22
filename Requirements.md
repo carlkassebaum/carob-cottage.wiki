@@ -5,11 +5,13 @@
   * Historical Information about the property
   * Appropriate photo gallery of photos
   * Terms and Conditions of the property
+  * Features of the property
+  * Information about the owner
 ## Booking System
 #### Mandatory Requirements
 * The system shall allow clients to request days to book using a calendar.
 * A price estimation for the clients booking shall be displayed to the client on request.
-* Bookings shall be sent to the administrator _and_ the client, containing the following information:
+* The user will be required to 
   * Name
   * Postcode (optional) 
   * Country
@@ -20,6 +22,9 @@
   * Preferred payment method: 
     * Cash on arrival
     * Direct debit
+  * Arrival Date
+  * Departure Date 
+* The user must accept the terms and conditions prior to placing a booking.
 * The system must alert clients if they enter their email address incorrectly, or omit required information 
 * Customers shall receive a confirmation email upon placing a booking request, outlining: 
   * Cost
@@ -48,10 +53,11 @@
 * The system shall have a separate login for various administrators. 
 * The system may allow the administrator to add/remove key locations from the key locations map.
 #### Desired Requirements
+* The system shall keep a log of all booking requests received through it, and provide an intuitive way to display these. 
 
 # Non-functional Requirements 
 * The system should respond to all client requests within 5 seconds.
 * The system should be able to handle 10 simultaneous clients.
 * The system should protect the data of the book-in system and only allow access to the authorised administrator. 
 * The system should be advertised using Google Advertising.
-* The system should appear appropriately on mobile, tablet and desktop devices, regardless of screen size.
+* The front end website of the system should appear appropriately on mobile, tablet and desktop devices, regardless of screen size.
