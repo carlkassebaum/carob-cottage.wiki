@@ -1,4 +1,3 @@
-# Site Information 
 Here is the critical information to be integrated into the site. This information is conveyed through various mechanisms throughout the site, however all of it is captured in one way or another. 
 
 ## Tariff Information
@@ -60,3 +59,22 @@ a) Breach of these rules is a breach of the Terms and Conditions of occupancy. E
 b) The Owner/Manager reserves the right to terminate permission to occupy and to evict from the Property, Guests or Visitors who refuse to follow these rules or who cause a nuisance.
 
 ## Historical Information
+
+## Property Features
+
+The 3 bedrooms include a queen size bed in the main room, a double in the second and a single in the 3rd bedroom.
+
+* Fully self contained accommodation for up to 5 people
+* Only the queen bedroom will be made available when 1 couple only is staying. If you are 2 singles please let the manager know when booking.
+* Slow combustion log fire in lounge room
+* Reverse cycle air conditioning in the lounge and fans in all bedrooms
+* Fully equipped kitchen
+* Laundry with automatic washing machine & clothes dryer
+* All linen provided
+* Full sized bath tub as well as a separate shower in the bathroom
+* Outdoor dining area with BBQ
+* Light breakfast provisions supplied for the first morning for stays of 2 or more nights.
+* The cottage is not appropriate for children 
+* The cottage is not appropriate for wheelchairs or people with limited mobility
+* Free WIFI
+* If your mobile phone provider is Telstra, Carob Cottage is in a "black spot" so you will receive little or no service. 
