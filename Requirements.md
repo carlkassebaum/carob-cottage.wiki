@@ -36,8 +36,9 @@
   * Key places of interest.
   * Descriptions of places.
 * The system shall provide a link to barossa.com.
+
 #### Desired Requirements
-* The system may allow the administrator to add/remove key locations from the key locations map.
+* If the administrator accepts the booking request, the system shall automatically send an email to the user, outlining all details usually sent by the administrator to the client, outlining in the "Client Approval Documentation" Wiki page. 
 
 ## Website - Administrative Control 
 #### Mandatory Requirements
@@ -45,6 +46,8 @@
 * The system shall allow the administrators to add and remove bookings.
 * The system shall allow the administrator to change price rates.
 * The system shall have a separate login for various administrators. 
+* The system may allow the administrator to add/remove key locations from the key locations map.
+#### Desired Requirements
 
 # Non-functional Requirements 
 * The system should respond to all client requests within 5 seconds.
