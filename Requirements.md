@@ -6,6 +6,7 @@
   * Appropriate photo gallery of photos
   * Terms and Conditions of the property
 ## Booking System
+#### Mandatory Requirements
 * The system shall allow clients to request days to book using a calendar.
 * A price estimation for the clients booking shall be displayed to the client on request.
 * Bookings shall be sent to the administrator via email
@@ -28,20 +29,18 @@
   * Email
 * The calendar shall synchronise with AirBNB, and any additional services which are available
 ## Location
-### Mandatory Requirements
+#### Mandatory Requirements
 * The system shall display a map with the location of Carob Cottage on it, along with key locations of places of interest
 * The system shall allow users to toggle key locations based on walking distance, 10 minute drive, half an hour drive, and an hours drive. 
-### Nice to Have
-* The system may allow the administrator to add/remove key locations from the key locations map
 * The system shall display users with a list of key places of interest, providing: 
   * Key places of interest
   * Descriptions of places
 * The system shall provide a link to barossa.com 
-#### Nice To Have
-* The system shall allow users to send messages to the host 
+#### Desired Requirements
+* The system may allow the administrator to add/remove key locations from the key locations map
 
 ## Website - Administrative Control 
-### Mandatory Requirements
+#### Mandatory Requirements
 * Upon receiving a booking request, the system shall allow the administrator to approve the booking or reject the booking.
 * The system shall allow the administrators to add and remove bookings.
 * The system shall allow the administrator to change price rates.
