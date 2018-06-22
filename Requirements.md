@@ -7,9 +7,11 @@
   * Terms and Conditions of the property
   * Features of the property
   * Information about the owner
-  * Great Reviews from our guest book
+  * Great Reviews from the guest book
+  * A link to the company Facebook page
 ## Booking System
 #### Mandatory Requirements
+* The system shall allow clients to quickly check availability through the site toolbar.
 * The system shall allow clients to request days to book using a calendar.
 * A price estimation for the clients booking shall be displayed to the client on request.
 * The user will be required to 
