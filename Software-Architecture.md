@@ -75,6 +75,7 @@
     <td>class</td>
     <td>Styling for each button</td>
   </tr>
+
   <tr>
     <td>home_header</td>
     <td>id</td>
