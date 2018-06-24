@@ -61,3 +61,4 @@ The system shall provide the following information to users:
 * The system should protect the data of the book-in system and only allow access to the authorised administrator. 
 * The system should be advertised using Google Advertising.
 * The front end website of the system should appear appropriately on mobile, tablet and desktop devices, regardless of screen size.
+* Calendars and emails for the system are to be managed via a google account. 
