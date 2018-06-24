@@ -2,9 +2,13 @@
 
 <table style="width:100%">
   <tr>
+    <th>Page/Structural Element</th>
     <th>Name</th>
     <th>Type</th>
     <th>Description</th>
+  </tr>
+  <tr>
+    <td rowspan="6"><i style="text-align:center">Navigation Bar</i></td>
   </tr>
   <tr>
     <td>availability_check</td>
@@ -33,6 +37,9 @@
   </tr>
 
   <tr>
+    <td rowspan="4"><i style="text-align:center">Footer</i></td>
+  </tr>
+  <tr>
     <td>footer</td>
     <td>class</td>
     <td>Styling for the footer</td>
@@ -49,11 +56,15 @@
   </tr>
 
   <tr>
+    <td>Image Slider</td>
     <td>bxslider</td>
     <td>class</td>
     <td>Styling and operation of the image slider</td>
   </tr>
 
+  <tr>
+    <td rowspan="4"><i style="text-align:center">Form</i></td>
+  </tr>
   <tr>
     <td>form_tag</td>
     <td>class</td>
@@ -71,11 +82,17 @@
   </tr>
 
   <tr>
+    <td rowspan="2"><i style="text-align:center">Cross Site</i></td>
+  </tr>
+  <tr>
     <td>button</td>
     <td>class</td>
     <td>Styling for each button</td>
   </tr>
 
+  <tr>
+    <td rowspan="3"><i style="text-align:center">Home Page</i></td>
+  </tr>
   <tr>
     <td>home_header</td>
     <td>id</td>
@@ -85,6 +102,10 @@
     <td>home_image_slider</td>
     <td>id</td>
     <td>Specific slider styling for the home page</td>
+  </tr>
+
+  <tr>
+    <td rowspan="4"><i style="text-align:center">Amentity Page</i></td>
   </tr>
   <tr>
     <td>amenity_logo</td>
@@ -101,6 +122,10 @@
     <td>class</td>
     <td>Correct styling of each amenity description</td>
   </tr>
+
+  <tr>
+    <td rowspan="3"><i style="text-align:center">About Us</i></td>
+  </tr>
   <tr>
     <td>about_photo</td>
     <td>class</td>
@@ -111,10 +136,9 @@
     <td>class</td>
     <td>Correct styling of each 'about' description</td>
   </tr>
+
   <tr>
-    <td>amenity_logo</td>
-    <td>class</td>
-    <td>Correct styling of each amenity logo</td>
+    <td rowspan="3"><i style="text-align:center">Gallery</i></td>
   </tr>
   <tr>
     <td>gallery_image_slider</td>
@@ -125,6 +149,10 @@
     <td>gallery_description</td>
     <td>id</td>
     <td>Description for each gallery item</td>
+  </tr>
+
+  <tr>
+    <td rowspan="4"><i style="text-align:center">Contact Us</i></td>
   </tr>
   <tr>
     <td>contact_us_information</td>
@@ -140,6 +168,10 @@
     <td>contact_us_form</td>
     <td>id</td>
     <td>Overall wrapper for the 'contact us' form</td>
+  </tr>
+
+  <tr>
+    <td rowspan="6"><i style="text-align:center">About the Area</i></td>
   </tr>
   <tr>
     <td>area_subtitle</td>
@@ -165,6 +197,10 @@
     <td>area_category_description</td>
     <td>class</td>
     <td>The description for each activity for the location</td>
+  </tr>
+
+  <tr>
+    <td rowspan="5"><i style="text-align:center">Reservation</i></td>
   </tr>
   <tr>
     <td>reservation_subtitle</td>
