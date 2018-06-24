@@ -7,8 +7,13 @@
     <th>Description</th>
   </tr>
   <tr>
+    <td>availability_check</td>
+    <td>id</td>
+    <td>Styling of the availability check tab on the nav bar</td>
+  </tr>
+  <tr>
     <td>nav_bar</td>
-    <td>Class</td>
+    <td>class</td>
     <td>Class for the top navigation bar</td>
   </tr>
   <tr>
@@ -26,14 +31,10 @@
     <td>class</td>
     <td>Styling of the check in buttons on the nav bar</td>
   </tr>
-  <tr>
-    <td>availability_check</td>
-    <td>id</td>
-    <td>Styling of the availability check tab on the nav bar</td>
-  </tr>
+
   <tr>
     <td>footer</td>
-    <td>Class</td>
+    <td>class</td>
     <td>Styling for the footer</td>
   </tr>
   <tr>
@@ -46,11 +47,13 @@
     <td>class</td>
     <td>Styling each footer button</td>
   </tr>
+
   <tr>
     <td>bxslider</td>
     <td>class</td>
     <td>Styling and operation of the image slider</td>
   </tr>
+
   <tr>
     <td>form_tag</td>
     <td>class</td>
@@ -61,6 +64,13 @@
     <td>class</td>
     <td>Styling of each form field</td>
   </tr>
+  <tr>
+    <td>form_check</td>
+    <td>id</td>
+    <td>Check box on a form</td>
+  </tr>
+
+  <tr>
     <td>button</td>
     <td>class</td>
     <td>Styling for each button</td>
@@ -130,5 +140,49 @@
     <td>id</td>
     <td>Overall wrapper for the 'contact us' form</td>
   </tr>
-
+  <tr>
+    <td>area_subtitle</td>
+    <td>id</td>
+    <td>Subtitle for the about page</td>
+  </tr>
+  <tr>
+    <td>area_distance_category</td>
+    <td>class</td>
+    <td>The description for each section of the about page</td>
+  </tr>
+  <tr>
+    <td>area_categories_table</td>
+    <td>class</td>
+    <td>Class to style the table organising the </td>
+  </tr>
+  <tr>
+    <td>area_category_image</td>
+    <td>class</td>
+    <td>The image for each activity for the location</td>
+  </tr>
+  <tr>
+    <td>area_category_description</td>
+    <td>class</td>
+    <td>The description for each activity for the location</td>
+  </tr>
+  <tr>
+    <td>reservation_subtitle</td>
+    <td>id</td>
+    <td>Introductory writing on the reservation page</td>
+  </tr>
+  <tr>
+    <td>property_details_header</td>
+    <td>id</td>
+    <td>The drop down option at the top of the booking & property details tab</td>
+  </tr>
+  <tr>
+    <td>property_details_body</td>
+    <td>id</td>
+    <td>Body of the property details drop down</td>
+  </tr>
+  <tr>
+    <td>reservation_calendar</td>
+    <td>id</td>
+    <td>The calendar for the reservation page</td>
+  </tr>
 </table>
