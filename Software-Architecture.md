@@ -56,14 +56,7 @@
   </tr>
 
   <tr>
-    <td>Image Slider</td>
-    <td>bxslider</td>
-    <td>class</td>
-    <td>Styling and operation of the image slider</td>
-  </tr>
-
-  <tr>
-    <td rowspan="4"><i style="text-align:center">Form</i></td>
+    <td rowspan="5"><i style="text-align:center">Form</i></td>
   </tr>
   <tr>
     <td>form_tag</td>
@@ -77,17 +70,32 @@
   </tr>
   <tr>
     <td>form_check</td>
-    <td>id</td>
+    <td>class</td>
     <td>Check box on a form</td>
+  </tr>
+  <tr>
+    <td>form_toggle</td>
+    <td>class</td>
+    <td>Toggle field</td>
   </tr>
 
   <tr>
-    <td rowspan="2"><i style="text-align:center">Cross Site</i></td>
+    <td rowspan="4"><i style="text-align:center">Cross Site</i></td>
   </tr>
   <tr>
     <td>button</td>
     <td>class</td>
     <td>Styling for each button</td>
+  </tr>
+  <tr>
+    <td>bxslider</td>
+    <td>class</td>
+    <td>Styling and operation of the image slider</td>
+  </tr>
+  <tr>
+    <td>calendar</td>
+    <td>class</td>
+    <td>Generic styling of the site calendar</td>
   </tr>
 
   <tr>
@@ -222,4 +230,76 @@
     <td>id</td>
     <td>The calendar for the reservation page</td>
   </tr>
+
+  <tr>
+    <td rowspan="4"><i style="text-align:center">Admin Login</i></td>
+  </tr>
+  <tr>
+    <td>login_photo</td>
+    <td>id</td>
+    <td>The photo to be displayed on the login page</td>
+  </tr>
+  <tr>
+    <td>login_pane</td>
+    <td>id</td>
+    <td>The login pane div</td>
+  </tr>
+  <tr>
+    <td>forgot_password</td>
+    <td>id</td>
+    <td>Forgot your password button</td>
+  </tr>
+
+  <tr>
+    <td rowspan="4"><i style="text-align:center">Admin Home</i></td>
+  </tr>
+  <tr>
+    <td>booking_summary</td>
+    <td>id</td>
+    <td>The summary of bookings</td>
+  </tr>
+  <tr>
+    <td>price_summary</td>
+    <td>id</td>
+    <td>summary of prices</td>
+  </tr>
+  <tr>
+    <td>summary_calendar</td>
+    <td>id</td>
+    <td>The calendar for the reservation page</td>
+  </tr>
+
+  <tr>
+    <td rowspan="2"><i style="text-align:center">Individual Booking Page</i></td>
+  </tr>
+  <tr>
+    <td>booking_details</td>
+    <td>id</td>
+    <td>The table to contain the booking details</td>
+  </tr>
+
+  <tr>
+    <td rowspan="2"><i style="text-align:center">Price Manager</i></td>
+  </tr>
+  <tr>
+    <td>price_description</td>
+    <td>class</td>
+    <td>Table for each price description item</td>
+  </tr>
+
+  <tr>
+    <td rowspan="3"><i style="text-align:center">New Price</i></td>
+  </tr>
+  <tr>
+    <td>price_calendar</td>
+    <td>id</td>
+    <td>The individual calendar for the price range selection</td>
+  </tr>
+  <tr>
+    <td>price_button</td>
+    <td>class</td>
+    <td>The individual calendar for the price range selection</td>
+  </tr>
+
+
 </table>
