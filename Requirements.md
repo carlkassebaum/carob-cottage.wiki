@@ -20,7 +20,7 @@ The system shall provide the following information to users:
   * Country
   * Telephone
   * Email
-  * Number of people
+  * Number of people (between 1 and 5)
   * ETA (after 2pm)
   * Preferred payment method: 
     * Cash on arrival (Option 2)
@@ -36,6 +36,7 @@ The system shall provide the following information to users:
   * ETA 
   * Email
 * The calendar shall synchronise with AirBNB, and any additional services which are available.
+* If the customer selects direct debit as the preferred payment method, the system shall alert customers that their details will be collected later by email. 
 ## Location
 #### Mandatory Requirements
 * The system shall display a map with the location of Carob Cottage on it, along with key locations of places of interest.
