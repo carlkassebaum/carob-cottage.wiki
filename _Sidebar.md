@@ -9,7 +9,11 @@
 
 # Site Structure
 
-[Site Layout](https://github.com/carlkassebaum/carob-cottage/wiki/Site-Layout)  
+[Site Layout](https://github.com/carlkassebaum/carob-cottage/wiki/Site-Layout) 
+* [Page Layout](https://github.com/carlkassebaum/carob-cottage/wiki/Page-Layout)    
+* [Customer Pages](https://github.com/carlkassebaum/carob-cottage/wiki/Customer-Page-Layouts)    
+* [Administrative Pages](https://github.com/carlkassebaum/carob-cottage/wiki/Administrator-Page-Layouts)    
+
 [CSS Structure](https://github.com/carlkassebaum/carob-cottage/wiki/CSS-Classes-and-IDs)
 
 # System Architecture
