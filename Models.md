@@ -2,17 +2,13 @@
 
 ![Model UML](https://github.com/carlkassebaum/carob-cottage/blob/master/documentation/software_architecture/Model_UML.png)
 
-The models this project can be found in:
-```
-documents/software_architecture/architecture.pub
-```
 ## Attribute Description
 
 #### Booking Model
-
+This captures all required information for bookings in the system. 
 <table>
   <tr>
-    <th> Name:Type </th><th> Name:Type </th><th> Name:Type </th>
+    <th> Name:Type </th><th> Description </th><th> Setter/Getter? </th>
   </tr>
   <tr>
     <td>- name: string</td>
@@ -81,5 +77,86 @@ documents/software_architecture/architecture.pub
     <td>Both</td>
   </tr>
 
+  <tr>
+    <td>- status: string</td>
+    <td>Is the booking 'Reserved', 'Booked', 'Deleted'</td>
+    <td> Both </td>
+  </tr>
+
 </table>
 
+#### PriceRule Model
+
+<table>
+  <tr>
+    <th> Name:Type </th><th> Description </th><th> Setter/Getter? </th>
+  </tr>
+  <tr>
+    <td>- name: string</td>
+    <td>The name of this price rule</td>
+    <td>Both</td>
+  </tr>
+
+  <tr>
+    <td>- value: integer</td>
+    <td>The core price for this rule</td>
+    <td>Both</td>
+  </tr>
+
+  <tr>
+    <td>- period_type: string</td>
+    <td>Is the price ‘fixed’ or charged ‘per night’? </td>
+    <td>Both</td>
+  </tr>
+
+  <tr>
+    <td>- min_number_of_people: integer</td>
+    <td>The minimum number of people this rule applies to</td>
+    <td>Both</td>
+  </tr>
+
+  <tr>
+    <td>- max_number_of_people: integer</td>
+    <td>The maximum number of people this rule applies to</td>
+    <td>Both
+    </td>
+  </tr>
+
+  <tr>
+    <td>- start_date: date</td>
+    <td>The starting date for this rule (the rule applies starting from the night of the date)</td>
+    <td>Both</td>
+  </tr>
+
+  <tr>
+    <td>- end_date: date</td>
+    <td>The end date for this rule (the rule applies starting from the end of the date)</td>
+    <td>Both</td>
+  </tr>
+</table>
+
+#### Administrator Model
+
+<table>
+  <tr>
+    <th> Name:Type </th><th> Description </th><th> Setter/Getter? </th>
+  </tr>
+  <tr>
+    <td>- name: string</td>
+    <td>Administrators name</td>
+    <td>Both</td>
+  </tr>
+
+  <tr>
+    <td>- password_digest: string</td>
+    <td>Administrators password digest</td>
+    <td>None</td>
+  </tr>
+
+  <tr>
+    <td>- email_address: string</td>
+    <td>Adminstrators email address</td>
+    <td>Both</td>
+  </tr>
+
+</table>
