@@ -19,7 +19,7 @@
 # System Architecture
 [High Level Architecture](https://github.com/carlkassebaum/carob-cottage/wiki/High-Level-Architecture) 
 ##### MVC 
-[Models](https://github.com/carlkassebaum/carob-cottage/wiki/Models)
+[Models](https://github.com/carlkassebaum/carob-cottage/wiki/Models)  
 [Controllers](https://github.com/carlkassebaum/carob-cottage/wiki/Controllers)
 ##### Reservation System
 [Reservation Calendar Javascript FSA](https://github.com/carlkassebaum/carob-cottage/wiki/Reservation-Calendar-Javascript-FSA)
