@@ -1,3 +1,6 @@
+## Design Explanation 
+[Key Design Elements](https://github.com/carlkassebaum/carob-cottage/wiki/Key-Design-Decisions)  
+
 ## Requirements
 
 [Functional Requirements](https://github.com/carlkassebaum/carob-cottage/wiki/Functional-Requirements)  
@@ -10,4 +13,4 @@
 [CSS Structure](https://github.com/carlkassebaum/carob-cottage/wiki/CSS-Classes-and-IDs)
 
 ## System Architecture
-
+[High Level Architecture](https://github.com/carlkassebaum/carob-cottage/wiki/High-Level-Architecture)
