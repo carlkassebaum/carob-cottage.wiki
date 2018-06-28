@@ -300,6 +300,4 @@
     <td>class</td>
     <td>The individual calendar for the price range selection</td>
   </tr>
-
-
 </table>
