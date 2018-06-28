@@ -1,8 +1,7 @@
-# Pages
-
 ## Requirements
 
 [Functional Requirements](https://github.com/carlkassebaum/carob-cottage/wiki/Functional-Requirements)
+[Non-Functional Requirements(https://github.com/carlkassebaum/carob-cottage/wiki/Non-Functional-Requirements)
 
 ## System Architecture
 
