@@ -1,1 +1,0 @@
-![Navigation Bar](https://github.com/carlkassebaum/carob-cottage/blob/master/documentation/site_layout/page_layouts/navigation_bar.png)
