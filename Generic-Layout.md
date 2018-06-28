@@ -1,0 +1,1 @@
+![overall_layout.png](https://github.com/carlkassebaum/carob-cottage/blob/master/documentation/site_layout/page_layouts/overall_layout.png)
