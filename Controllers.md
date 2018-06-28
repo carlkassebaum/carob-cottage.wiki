@@ -1,4 +1,4 @@
-## Static Pages Controller
+## StaticPages Controller
 Serves static front end pages to customers. 
 
 ## Administration Controller
