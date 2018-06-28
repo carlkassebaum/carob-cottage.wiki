@@ -1,5 +1,5 @@
 # Design
-[Design Aspects](https://github.com/carlkassebaum/carob-cottage/wiki/Key-Design-Decisions)  
+[Design Aspects](https://github.com/carlkassebaum/carob-cottage/wiki/Design-Aspects)  
 
 # Requirements
 
