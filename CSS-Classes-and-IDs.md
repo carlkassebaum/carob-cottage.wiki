@@ -1,4 +1,4 @@
-In an attempt to maintain a sensible CSS structure, the following outlines the CSS classes and IDs found within the software. 
+In an attempt to maintain a sensible CSS structure, the following outlines the CSS classes and IDs found within the software. An outline of how these classes and ids are used throughout the site is provided [here](https://github.com/carlkassebaum/carob-cottage/raw/master/documentation/site_layout/css_design/css_design.pdf).
 
 # CSS Classes and IDs
 
