@@ -1,6 +1,5 @@
 Customers looking to stay at carob cottage will see the following pages. 
 
-## Home Page
 <table>
   <tr>
      <td>
