@@ -1,1 +1,1 @@
-[]
+![Key design aspects](https://github.com/carlkassebaum/carob-cottage/blob/master/documentation/software_architecture/design_aspects.png)
