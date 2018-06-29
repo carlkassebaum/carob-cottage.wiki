@@ -36,7 +36,7 @@ This captures all required information for bookings in the system.
   </tr>
 
   <tr>
-    <td>- email: string</td>
+    <td>- email_address: string</td>
     <td>Customer email address (must be valid)</td>
     <td>Both</td>
   </tr>
